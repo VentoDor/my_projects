@@ -6,7 +6,7 @@ This project analyzes the impact of different subscription pricing models on use
 ## Experiment Setup
 - Control: $5.99/month (3-day trial)
 - Treatment: $2.99/week (3-day trial)
-- Duration: 1 week
+- Duration: 1 mounth
 - Markets: US, UK, Canada, Australia
 
 ## Metrics
